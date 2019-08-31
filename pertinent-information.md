@@ -37,10 +37,10 @@ SUB COMPONENTS
 
 FUNCTIONS
 
-Mixes all the materials present in the vessel evenly.
-If a small quantity of liquid is required during mixing,spraying unit mixes the liquid evenly with the main ingredient.
-It provides fast & efficient blending.
-The outer ribbons move the material from the ends to the centre while the inner ribbons move the material from the centre to the ends.
+* Mixes all the materials present in the vessel evenly.
+* If a small quantity of liquid is required during mixing,spraying unit mixes the liquid evenly with the main ingredient.
+* It provides fast & efficient blending.
+* The outer ribbons move the material from the ends to the centre while the inner ribbons move the material from the centre to the ends.
 * Radial movement is achieved because of the rotational motion of the ribbons.This results homogenous blending to be achieved in a shorter time.
 
 
