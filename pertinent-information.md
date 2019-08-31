@@ -19,6 +19,22 @@
 
          The design of the blender also makes suitable to dry stage reaction for the application such as starch, gum & cellulose derivatives. It's also provided with various range of accessories such as liquid spray system, controlled rate discharge device, jackets to control or to vary the temperature of the mass.
 
+COMPONENTS
+
+A large 'U' shaped vessel.
+Double helical ribbon agitator with inner & outer ribbon agitators.
+Pulley connection. 
+Manual valves to start & stop the working of the ribbon agitator.
+Discharge valves at the bottom.
+
+
+SUB COMPONENTS
+
+* High efficiency & energy saving motor of 10HP-15HP for 1000kg of product mass.
+* Cycloid reducers
+* A Spray pipe for adding liquids ins situated above the ribbons.
+* External jacket for the product material can be provided by heating or cooling it.
+
 
 
 
