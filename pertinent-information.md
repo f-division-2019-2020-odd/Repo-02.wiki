@@ -21,11 +21,11 @@
 
 COMPONENTS
 
-A large 'U' shaped vessel.
-Double helical ribbon agitator with inner & outer ribbon agitators.
-Pulley connection. 
-Manual valves to start & stop the working of the ribbon agitator.
-Discharge valves at the bottom.
+* A large 'U' shaped vessel.
+* Double helical ribbon agitator with inner & outer ribbon agitators.
+* Pulley connection. 
+* Manual valves to start & stop the working of the ribbon agitator.
+* Discharge valves at the bottom.
 
 
 SUB COMPONENTS
