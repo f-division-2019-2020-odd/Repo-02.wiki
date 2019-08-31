@@ -14,7 +14,9 @@
 1.  ![ribbon blender](https://4.imimg.com/data4/PF/DA/MY-2379833/blender-500x500.jpg)
 
 1.RIBBON BLENDER
+
    Ribbon blender is one of the existing solutions for mixing the masalas. The entire unit of the ribbon blender is fabricated with engineering precision. Along with the double ribbons that provide to & fro, up & down movement to the powder. Two of choppers blades moving at cutting speed are provided at diagonally opposite sides to break lumps of the mixture. It accurately & rapidly blends small proportions into large stocks. Ribbon blender is also suitable to mix a small quantity of liquids to powder stocks. Offers you dust free operation, compact & excellent appearance.
+
          The design of the blender also makes suitable to dry stage reaction for the application such as starch, gum & cellulose derivatives. It's also provided with various range of accessories such as liquid spray system, controlled rate discharge device, jackets to control or to vary the temperature of the mass.
 
 
