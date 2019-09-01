@@ -13,7 +13,7 @@
 1.  ![coating pan](https://4.imimg.com/data4/HN/SA/MY-10629401/untitled-2-500x500.jpg)
 1.  ![ribbon blender](https://4.imimg.com/data4/PF/DA/MY-2379833/blender-500x500.jpg)
 
-1.RIBBON BLENDER
+# 1.RIBBON BLENDER
 
    Ribbon blender is one of the existing solutions for mixing the masalas. The entire unit of the ribbon blender is fabricated with engineering precision. Along with the double ribbons that provide to & fro, up & down movement to the powder. Two of choppers blades moving at cutting speed are provided at diagonally opposite sides to break lumps of the mixture. It accurately & rapidly blends small proportions into large stocks. Ribbon blender is also suitable to mix a small quantity of liquids to powder stocks. Offers you dust free operation, compact & excellent appearance.
 
@@ -56,7 +56,7 @@ TABLE-1
 |7.|Pulley connections|To apply appropriate force|  |
 
 
-2.COATING PAN
+# 2.COATING PAN
 
 The range of Coating Pan machine is extensively used for applying seasoning of fried product in uniform 
 manner.The unit comprises of ellipsoidal shaped pan fabricated using stainless steel sheet & mounted on the heavy duty reduction gear box shaft, which is driven by an electric motor. Exterior drum surfaces are available with satin finish or polished to near mirror finish to provide ease in cleaning of the unit.This type of pan is useful for potato chips, banana chips, fried or roasted nuts, cheese balls, cheese puffs & maize puffs.
