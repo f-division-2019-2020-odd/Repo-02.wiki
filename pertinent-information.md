@@ -43,6 +43,18 @@ FUNCTIONS
 * The outer ribbons move the material from the ends to the centre while the inner ribbons move the material from the centre to the ends.
 * Radial movement is achieved because of the rotational motion of the ribbons.This results homogenous blending to be achieved in a shorter time.
 
+                          TABLE-1
+
+|SL.NO|COMPONENTS USED|WORKING PRINCIPLE IDENTIFIED|LINKS|
+|--|--|--|--|
+|1.| A Large 'U' Shaped vessel|To provide sufficient space to mix the materials|  |
+|2.|Double helical ribbon agitator|Mixes all the materials evenly|  |
+|3.|Motor|Helps the agitators to rotate in clockwise & anti-clockwise direction|  |
+|4.|Cycloid Reducer|To reduce the speed of the shaft|  |
+|5.|Spray pipe|To add a small amount of liquid when required|  | 
+|6.|Valves|To start & stop the working of the agitators|
+|7.|Pulley connections|To apply appropriate force|  |
+
 
 
 
