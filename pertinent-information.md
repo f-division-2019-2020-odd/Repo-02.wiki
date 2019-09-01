@@ -56,6 +56,38 @@ FUNCTIONS
 |7.|Pulley connections|To apply appropriate force|  |
 
 
+2.COATING PAN
+
+           The range of Coating Pan machine is extensively used for applying seasoning of fried product in uniform 
+ manner.The unit comprises of ellipsoidal shaped pan fabricated using stainless steel sheet & mounted on the heavy duty reduction gear box shaft, which is driven by an electric motor. Exterior drum surfaces are available with satin finish or polished to near mirror finish to provide ease in cleaning of the unit.This type of pan is useful for potato chips, banana chips, fried or roasted nuts, cheese balls, cheese puffs & maize puffs.
+
+ AVAILABLE MODELS OF COATING PAN
+
+|MODEL|3 FEET|5 FEET|
+|--|--|--|
+|HP|1.5|2|
+|RPM|1440|1440|
+|WEIGHT|155|195|
+|LENGTH|65|85|
+|HEIGHT|45|45|
+|WIDTH|27|29|
+|DRUM CAPACITY|40-50 KG|80-100 KG|
+
+COMPONENTS
+
+* A large ellipsoidal shaped pan fabricated with stainless steel.
+* Pan is open at one end & closed at the bottom with a plate while working.
+* Motor
+* A plate to cover the bottom end 
+
+FUNCTIONS
+
+Mixes all the materials uniformly but the masalas have to be added into the pan manually.
+Continuous revolving of the pan makes the work fast & efficient.
+
+
+
+
 
 
 
