@@ -43,7 +43,7 @@ FUNCTIONS
 * The outer ribbons move the material from the ends to the centre while the inner ribbons move the material from the centre to the ends.
 * Radial movement is achieved because of the rotational motion of the ribbons.This results homogenous blending to be achieved in a shorter time.
 
-                       #    TABLE-1
+TABLE-1
 
 |SL.NO|COMPONENTS USED|WORKING PRINCIPLE IDENTIFIED|LINKS|
 |--|--|--|--|
@@ -58,8 +58,8 @@ FUNCTIONS
 
 2.COATING PAN
 
-       The range of Coating Pan machine is extensively used for applying seasoning of fried product in uniform 
- manner.The unit comprises of ellipsoidal shaped pan fabricated using stainless steel sheet & mounted on the heavy duty reduction gear box shaft, which is driven by an electric motor. Exterior drum surfaces are available with satin finish or polished to near mirror finish to provide ease in cleaning of the unit.This type of pan is useful for potato chips, banana chips, fried or roasted nuts, cheese balls, cheese puffs & maize puffs.
+The range of Coating Pan machine is extensively used for applying seasoning of fried product in uniform 
+manner.The unit comprises of ellipsoidal shaped pan fabricated using stainless steel sheet & mounted on the heavy duty reduction gear box shaft, which is driven by an electric motor. Exterior drum surfaces are available with satin finish or polished to near mirror finish to provide ease in cleaning of the unit.This type of pan is useful for potato chips, banana chips, fried or roasted nuts, cheese balls, cheese puffs & maize puffs.
 
  AVAILABLE MODELS OF COATING PAN
 
