@@ -18,23 +18,25 @@
 
 # # Problem Defination Phase
   # Identifying Design Objectives
-  Portable
-  Maximum storage capacity
-  weight of the machine should be between 5-8 kg
-  user-friendly
+  * Portable
+*   Maximum storage capacity
+*   weight of the machine should be between 5-8 kg
+*   user-friendly
 
 
 # # Prioritizing the identified design objectives through Pair-wise Comparison Chart (PCC).
-|Objectives|Automatic|Customised|Storage capacity|score|
-|--|--|--|--|--|
-|Automatic|***|0|1|1|
-|Customised|1|***|1|0|
-|Storage capacity|0|0|***|0|
+|Objectives|portable|storage|weight|user-friendly|score|
+|--|--|--|--|--|--|
+|portable|***|0|1|0|1|
+|storage|1|***|1|1|3|
+|weight|0|0|***|0|0|
+|user-friendly|1|0|1|***|2|
 
 Ranking the objectives in order of decreasing value of importance and the list is
-1. Customised
-1. Automatic
-1. Storage capacity
+* Storage
+* user-friendly
+* Portable
+* Weight
 
 # Problem Defination version 1.1
 Design a customised and automatic snacks masala mixing machine with maximum storage capacity for different flavours.
