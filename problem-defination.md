@@ -18,9 +18,11 @@
 
 # # Problem Defination Phase
   # Identifying Design Objectives
-*  Automatic
-*  Customised level of spice
-*  Maximum storage capacity
+  Portable
+  Maximum storage capacity
+  weight of the machine should be between 5-8 kg
+  user-friendly
+
 
 # # Prioritizing the identified design objectives through Pair-wise Comparison Chart (PCC).
 |Objectives|Automatic|Customised|Storage capacity|score|
