@@ -1,4 +1,17 @@
 # # Questions
+|SL NO|QUESTIONS|ANSWERS|OBSERVATION|
+|--|--|--|--|
+|1.|What is the need to manufacture this machine?|The guests desire different type & level of spices?|Objective|
+|2.|What kind of machine do you want us to design?|Portable machine|Objective|
+|3.|What type of mechanism would you prefer?|Either ribbon blending or octagon blending|Objective|
+|4.|How much should the machine weigh?|5-8 kg|Objective|
+|5.|how compact should the machine be?|it must be able to store maximum spices and scacks|function|
+|6.|what other features do you require in the machine?|coating the masalas to the snacks uniformly|function|
+|7.|how do you expect the customer to be notified when the snack is ready?|with a beep|function|
+|8.|what is the budget for the machine?|it should not exceed Rs.3000|constraint|
+|9.|what is the time limit for the preparation of the snack?|2-3 minutes|constraint|
+|10.|how many types of masalas should the machine store?|it should store 3 types of masalas|constraint|
+
 
 
 
