@@ -45,8 +45,8 @@ FUNCTIONS
 
 TABLE-1
 
-|SL.NO|COMPONENTS USED|WORKING PRINCIPLE IDENTIFIED|LINKS|
-|--|--|--|--|
+|SL.NO|COMPONENTS USED|WORKING PRINCIPLE IDENTIFIED|
+|--|--|--|
 |1.| A Large 'U' Shaped vessel|To provide sufficient space to mix the materials|  |
 |2.|Double helical ribbon agitator|Mixes all the materials evenly|  |
 |3.|Motor|Helps the agitators to rotate in clockwise & anti-clockwise direction|  |
