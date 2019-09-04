@@ -21,7 +21,7 @@
 
 * Portable
 * Maximum storage capacity
-* Weight of the machine should be between 5-8 kg
+* Minimum weight
 * User-friendly
 
 
@@ -48,6 +48,7 @@ Design a customised and automatic snacks masala mixing machine with maximum stor
 * snacks should be ready within 2-3 minutes
 * Cost of the machine should not exceed Rs.3000
 * Atleast 3 spices should be stored
+* Weight of the machine should be between 5=8 kg
 
 # Problem defination version 1.2
 Design a customised and automatic snacks masala mixing machine with maximum storage capacity for different flavours. the machine should be able to store atleast 3 masalas and be able to prepare the snacks within 2-3 minutes. the cost of the machine should not exceed Rs.3000.
