@@ -1,4 +1,5 @@
-# # Questions
+# QUESTIONS
+
 |SL NO|QUESTIONS|ANSWERS|OBSERVATION|
 |--|--|--|--|
 |1.|What is the need to manufacture this machine?|The guests desire different type & level of spices?|Objective|
@@ -15,34 +16,35 @@
 
 
 
+# PROBLEM DEFINITION
+## IDENTIFYING THE DESIGN OBJECTIVE
 
-# # Problem Defination Phase
-  # Identifying Design Objectives
-  * Portable
-*   Maximum storage capacity
-*   weight of the machine should be between 5-8 kg
-*   user-friendly
-
-
-# # Prioritizing the identified design objectives through Pair-wise Comparison Chart (PCC).
-|Objectives|portable|storage|weight|user-friendly|score|
-|--|--|--|--|--|--|
-|portable|***|0|1|0|1|
-|storage|1|***|1|1|3|
-|weight|0|0|***|0|0|
-|user-friendly|1|0|1|***|2|
-
-Ranking the objectives in order of decreasing value of importance and the list is
-* Storage
-* user-friendly
 * Portable
-* Weight
+* Maximum storage capacity
+* Weight of the machine should be between 5-8 kg
+* User-friendly
+
+
+ ## PRIORITIZING THE IDENTIFIED DESIGN OBJECTIVES THROUGH PAIR-WISE COMPARISON CHART (PCC).
+
+|OBJECTIVES|Portable|Storage|Weight|User-friendly|score|
+|--|--|--|--|--|--|
+|Portable|***|0|1|0|1|
+|Storage|1|***|1|1|3|
+|Weight|0|0|***|0|0|
+|User-friendly|1|0|1|***|2|
+
+## Ranking the objectives in order of decreasing value of importance and the list is:
+*  Storage
+*  user-friendly
+*  Portable
+*  Weight
 
 # Problem Defination version 1.1
 Design a customised and automatic snacks masala mixing machine with maximum storage capacity for different flavours.
 
 
- #  Identifying Constraints
+## IDENTIFYING CONSTRAINTS
 * snacks should be ready within 2-3 minutes
 * Cost of the machine should not exceed Rs.3000
 * Atleast 3 spices should be stored
@@ -51,9 +53,12 @@ Design a customised and automatic snacks masala mixing machine with maximum stor
 Design a customised and automatic snacks masala mixing machine with maximum storage capacity for different flavours. the machine should be able to store atleast 3 masalas and be able to prepare the snacks within 2-3 minutes. the cost of the machine should not exceed Rs.3000.
 
 
-  # Establishing Functions
- *  Coating masala to the snacks
-*   Storage of masala
+ ##  ESTABLISHING FUNCTIONS
+* Coating the masalas to the snacks uniformly
+* storing the masalas & snacks 
+* Notifies the customers with a beep when the snack is ready
+ 
+
 
 # Problem defination version 1.3
 Design a customised and automatic snacks masala mixing machine with maximum storage capacity for different flavours. the machine should be able to store atleast 3 masalas and be able to prepare the snacks within 2-3 minutes. the cost of the machine should not exceed Rs.3000. the main functions of the machine would include coating the masala uniformly to the snacks and storage of masala.
