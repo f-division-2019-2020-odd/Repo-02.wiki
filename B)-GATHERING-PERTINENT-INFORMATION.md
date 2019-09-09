@@ -79,6 +79,41 @@ FUNCTIONS
 * Mixes all the materials uniformly but the masalas have to be added into the pan manually.
 * Continuous revolving of the pan makes the work fast & efficient.
 
+3.HOT AIR POPCORN MACHINE
+When the unit is powered,the fan blows air over heating element, through the path & out the vent.On top of the vent are the popcorn kernels.Once the air is hot enough & it passes over the kernels, they pop without any fatty oils.
+
+i.LIBRA POPCORN MAKER
+This simple yet efficient electric machine from Libra can get its job done very perfectly.It uses the hot air circulation technology.It comes with a nonstick frying bowl.It has a multipurpose lid that can also be used to serve the popcorns.
+
+FEATURES:
+* Powerful motor for the speedy operation.
+* Hot air circulation technology.
+* 40-60G capacity per shot
+* Nonstick chamber
+* One touch operation
+* Compact design
+* Nice built 
+* Easy to use
+* Cleaning is very easy
+
+ii.SINGER CORN DELITE SNACK MAKER
+This machine from Singer combines quality, performance & versatility all in one.This machine lets us make a variety of delicious snacks including roasted peanuts, dry fruits & namkeens. It comes wit a heating element that helps us to make our favorite snacks in no time.
+
+FEATURES:
+* Halogen heating element
+* Detachable nonstick cooking plate
+* Rolling stirrer
+* Anti-slip rubber feet
+* Cook & serve bowl
+* Option for with & without oil cooking
+* Build quality & reliability is very good  
+
+
+
+
+
+
+
 
 # SOURCES OF INFORMATION
 * youtube videos
