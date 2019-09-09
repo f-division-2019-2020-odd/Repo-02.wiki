@@ -41,8 +41,7 @@
 *  Weight
 
 # Problem Defination version 1.1
-Design of snacks mixing Masala hear the storage of mixing masala is two kg.  It  should contain two to three types of masala  and it should be used as friendly  and it should have friendly code to that mixing masala. It should be portable from one place to another place and it can be convinent and it should have lesser weight up to five to eight kg. 
-
+Design a snacks masala mixing machine with maximum storage capacity for the snacks as well as flavours,it should be user friendly to the customers that will provide the desired level of spice to thier snacks. The machine is preferred to be portable with minimum weight.
 
 ## IDENTIFYING CONSTRAINTS
 * snacks should be ready within 2-3 minutes
