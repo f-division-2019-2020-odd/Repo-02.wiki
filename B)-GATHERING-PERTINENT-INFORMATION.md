@@ -127,6 +127,7 @@ FEATURES:
 
 ## Relay Module 
 ### The relay module is a separate hardware device used for remote device switching. With it you can remotely control devices over a network or the Internet. Devices can be remotely powered on or off with commands coming from ClockWatch Enterprise delivered over a local or wide area network.The relay module is a separate hardware device used for remote device switching. With it you can remotely control devices over a network or the Internet. Devices can be remotely powered on or off with commands coming from ClockWatch Enterprise delivered over a local or wide area network.
+![relay module](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/share_-782509468.jpg)
  
 
 
