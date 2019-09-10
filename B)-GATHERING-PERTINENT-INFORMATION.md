@@ -81,6 +81,12 @@ FUNCTIONS
 
 # 3.HOT AIR POPCORN MACHINE
 
+![libra](https://assetscdn1.paytm.com/images/catalog/product/H/HO/HOMLIBRA-PM01-PATHE36879A9994D64/1562563646041_0..jpg?imwidth=282&impolicy=hq)
+
+![singer](https://www.envish.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/6/1/61lxsxbmfpl._sl1270_.jpg)
+
+
+
 When the unit is powered,the fan blows air over heating element, through the path & out the vent.On top of the vent are the popcorn kernels.Once the air is hot enough & it passes over the kernels, they pop without any fatty oils.
 
 ## i.LIBRA POPCORN MAKER
@@ -110,26 +116,11 @@ FEATURES:
 * Build quality & reliability is very good  
 
 
-
-
-
-
-
-
 # SOURCES OF INFORMATION
 * youtube videos
 * instructables.com
 * mechatronics.com
 * forums.adafruit.com
-## ARDUINO MEGA 2560
-### The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega is compatible with most shields designed for the Arduino Duemilanove or Diecimila. 
-# ![arduino](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/untitled.png)
-
-## Relay Module 
-### The relay module is a separate hardware device used for remote device switching. With it you can remotely control devices over a network or the Internet. Devices can be remotely powered on or off with commands coming from ClockWatch Enterprise delivered over a local or wide area network.The relay module is a separate hardware device used for remote device switching. With it you can remotely control devices over a network or the Internet. Devices can be remotely powered on or off with commands coming from ClockWatch Enterprise delivered over a local or wide area network.
-![relay module](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/share_-782509468.jpg)
- 
-
 
 
 
