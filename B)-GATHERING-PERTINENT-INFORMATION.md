@@ -137,6 +137,23 @@ FEATURES:
 |4.|Rotary discharge valves|Provides faster discharge rate|
 |5.|Pneumatic discharge systems|Provides faster discharge rate|
 
+# 5.PADDLE & TUMBLE BLENDERS
+For blends that require a gentler mixing action, food manufacturers may instead use the paddle blender & tumble blender.
+
+## i.PADDLE BLENDER:
+A horizontal paddle blender utilizes a U shaped trough.The agitator consists of several paddles & has less surface area at the periphery than a ribbon blender, thus providing lower shear & less heat development.
+
+## ii.TUMBLE BLENDER:
+The tumble blender is a rotating device that commonly comes in double coned configurations.Asymmetric vessels designed to reduce blend times & improve uniformly are also available. Generally tumble blenders operate at a speed of 5 to 25 revolutions per minute.Materials cascade & intermix as the vessel rotates. Mixing is very low-impact.
+
+FEATURES OF PADDLE & TUMBLE BLENDERS
+* Designs from heavy duty to extreme heavy duty.
+* Extensive selection of drives, seals, agitators & discharge gate designs
+* Tight tolerance construction,minimizing residual material following discharge
+* Flanged agitator shafts for vertical removal, conserving floor space
+* Batch or continuous configurations
+
+
 # SOURCES OF INFORMATION
 * youtube videos
 * instructables.com
