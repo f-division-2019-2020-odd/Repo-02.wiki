@@ -8,7 +8,7 @@ MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--|--|--|--|--|
 |STORAGE|  |  |  |  |
-|BEEP|  |  |  |  |
+|BEEP| ![led with beep](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/1-16052GH11K36.jpg) |  |  |  |
 |MECHANISM OF COATING|  |  |  |  |
 |DISPENSING|  |  |  |  |
 |WAYS OF SELECTING|  |  |  |  |
