@@ -119,17 +119,23 @@ FEATURES:
 The basic design of this machine consists of a cylindrical screw located at the vessel wall that conveys product from the bottom of the conical vessel to the product surface.The screw is attached to an arm which rotates around the perimeter of the vessel causing convective mixing & shear. 
 
 FEATURES:
-* Exceptional mixing accuracy:By employing Nauta mixer we can achieve excellent accuracy in mixing even when the  
-  components are present in minor quantity. 
+* Exceptional mixing accuracy:By employing Nauta mixer we can achieve excellent accuracy in mixing even when the components are present in minor quantity. 
 * Mixer design:Our Nauta mixer design ensures low maintenance & GMP model available for food application.
 * Mixer efficiency:Higher efficiency achieved compared to horizontal blenders.
 * Low power consumption
 * Gentle mixing achieved
-* Fast & full discharge:Rotary discharge valves& pneumatic discharge systems employed for faster discharge rate
+* Fast & full discharge:Rotary discharge valves & pneumatic discharge systems employed for faster discharge rate
 * Easy addition of liquid
 * Easy to clean:These conical mixers are easily cleanable either in a dry way using special extra large doors on the 
-  vessel or in a wet way using spray devices. 
+  vessel or in a wet way using spray devices.
 
+|SL.NO|COMPONENTS USED|PRINCIPLE IDENTIFIED|
+|--|--|--|
+|1.|A compact vessel|For the mixing to take place|
+|2.|Cylindrical screw|Conveys the product from the bottom of the conical vessel to the product surface|
+|3.|An arm|It rotates around the perimeter of the vessel causing convective mixing & shear|
+|4.|Rotary discharge valves|Provides faster discharge rate|
+|5.|Pneumatic discharge systems|Provides faster discharge rate|
 
 # SOURCES OF INFORMATION
 * youtube videos
