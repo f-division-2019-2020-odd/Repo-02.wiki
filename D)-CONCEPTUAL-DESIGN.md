@@ -10,6 +10,6 @@ MORPHOLOGICAL CHART
 |STORAGE|  |  |  |  |
 |BEEP| ![led with beep](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/1-16052GH11K36.jpg) | ![pizoelectric led with beep](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/614GxtMGbiL._SX425_.jpg) |  |  |
 |MECHANISM OF COATING|  |  |  |  |
-|DISPENSING|  |  |  |  |
+|DISPENSING|![pop dispensing](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/41IJbol4vcL._SX220_.jpg) |  |  |  |
 |WAYS OF SELECTING|![push buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/Arcade_video_game_buttons.jpg) | ![buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/500_F_212619191_FdiioFL3zPd7uITtYEloKercrC4kgtDl.jpg) | ![digital buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/feature_ecomode_main-760x378.jpg) |  |
 
