@@ -26,6 +26,20 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS
 
 
