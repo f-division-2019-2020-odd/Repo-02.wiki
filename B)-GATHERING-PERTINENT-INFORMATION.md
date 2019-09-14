@@ -49,6 +49,8 @@ TABLE-1
 |6.|Valves|To start & stop the working of the agitators|
 |7.|Pulley connections|To apply appropriate force|  |
 
+https://www.youtube.com/watch?v=OOMNQ8nMM-o&list=WL&index=56&t=0s
+
 
 # 2.COATING PAN
 
@@ -145,6 +147,10 @@ For blends that require a gentler mixing action, food manufacturers may instead 
 ## i.PADDLE BLENDER:
 A horizontal paddle blender utilizes a U shaped trough.The agitator consists of several paddles & has less surface area at the periphery than a ribbon blender, thus providing lower shear & less heat development.
 
+https://www.youtube.com/watch?v=YVbevi3IOXg
+https://www.youtube.com/watch?v=VHYjCrrbSwc
+
+
 ## ii.TUMBLE BLENDER:
 The tumble blender is a rotating device that commonly comes in double coned configurations.Asymmetric vessels designed to reduce blend times & improve uniformly are also available. Generally tumble blenders operate at a speed of 5 to 25 revolutions per minute.Materials cascade & intermix as the vessel rotates. Mixing is very low-impact.
 
@@ -154,6 +160,8 @@ FEATURES OF PADDLE & TUMBLE BLENDERS
 * Tight tolerance construction,minimizing residual material following discharge
 * Flanged agitator shafts for vertical removal, conserving floor space
 * Batch or continuous configurations
+
+https://www.youtube.com/watch?v=CEdsJ1e7hL0
 
 
 # SOURCES OF INFORMATION
