@@ -17,6 +17,16 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 1. Storage of snacks and masalas
 1. Serving the snacks
 
+# BLACK BOX MODEL
+
+
+
+# FUNCTION TREE
+
+
+
+
+# GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS
 
 
 
