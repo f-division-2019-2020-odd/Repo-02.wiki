@@ -19,7 +19,7 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 
 
 
-SNACKS MASALA MIXING MACHINE.
+
 
 
 
