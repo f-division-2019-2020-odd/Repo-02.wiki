@@ -23,7 +23,7 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 
 # FUNCTION TREE
 
-![fntree](https://github.com/f-division-2019-2020-odd/Repo-02/commit/5f907d9f5760b12c986fb3b64a5387e05f563c1d)
+
 
 
 
