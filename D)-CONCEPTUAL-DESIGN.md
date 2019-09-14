@@ -11,9 +11,11 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 |DATA|
 
 
-
-
-
+# FUNCTIONS OF THE SYSTEM
+1. Accepting customer's choice
+1. Preparing flavoured snack
+1. Storage of snacks and masalas
+1. Serving the snacks
 
 
 # MORPHOLOGICAL CHART
