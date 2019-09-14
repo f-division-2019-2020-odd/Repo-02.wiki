@@ -79,6 +79,8 @@ FUNCTIONS
 * Mixes all the materials uniformly but the masalas have to be added into the pan manually.
 * Continuous revolving of the pan makes the work fast & efficient.
 
+https://www.youtube.com/watch?v=OOMNQ8nMM-o&list=WL&index=56&t=0s
+
 # 3.HOT AIR POPCORN MACHINE
 
 ![libra](https://assetscdn1.paytm.com/images/catalog/product/H/HO/HOMLIBRA-PM01-PATHE36879A9994D64/1562563646041_0..jpg?imwidth=282&impolicy=hq)
