@@ -18,6 +18,11 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 1. Serving the snacks
 
 
+
+SNACKS MASALA MIXING MACHINE.
+
+
+
 # MORPHOLOGICAL CHART
 
 
