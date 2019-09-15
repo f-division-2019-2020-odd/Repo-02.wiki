@@ -43,7 +43,7 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 
 # GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS
 
-[https://github.com/f-division-2019-2020-odd/Repo-02/commit/8136a9080df7c1f6e0b651e16afdb94d178eac38#diff-6fe860674113c89833fbac51b278f516](glass box)
+![glass box](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/glassbox.jpg)
 
 
 
