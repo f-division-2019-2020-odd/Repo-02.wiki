@@ -18,7 +18,8 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 1. Serving the snacks
 
 # BLACK BOX MODEL
-[https://github.com/f-division-2019-2020-odd/Repo-02/commit/ca0b55d37272ad01e2cb1dbdb4c740fc6acee932#diff-58f5a5581c2266dc2ddf22e7da5e4624](black box)
+
+![black box](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/black%20box.jpg)
 
 
 
