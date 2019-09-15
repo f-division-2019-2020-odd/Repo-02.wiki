@@ -60,3 +60,11 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 |DISPENSING|![pop dispensing](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/41IJbol4vcL._SX220_.jpg) | ![diy](https://i.pinimg.com/564x/0f/fe/ec/0ffeec0f1f24401940be129fc9e949b4.jpg) | ![diy](https://ae01.alicdn.com/kf/HTB10wTFJVXXXXbbXVXXq6xXFXXXO/Automatic-infrared-induction-Candy-Machine-Gumball-Machine-Candy-Dispenser-Kids-Gift-Sweet-Mini-Bubble-Gum-Machine.jpg) |  |
 |USER'S CHOICE|![push buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/Arcade_video_game_buttons.jpg) | ![buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/500_F_212619191_FdiioFL3zPd7uITtYEloKercrC4kgtDl.jpg) | ![digital buttons](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/feature_ecomode_main-760x378.jpg) |  |
 
+
+# concept generation
+sketch 1
+
+![design1](https://github.com/f-division-2019-2020-odd/Repo-02/commit/ac1a72ab78707ca5ff73adcab946a27f997be3ed)
+
+
+
