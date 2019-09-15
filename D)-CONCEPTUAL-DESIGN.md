@@ -64,4 +64,5 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 # concept generation
 sketch 1
 
+![design1](https://github.com/f-division-2019-2020-odd/Repo-02/commit/adcf9e5e6f6c945d4981a75a7d6240ef3b3a24d8)
 
