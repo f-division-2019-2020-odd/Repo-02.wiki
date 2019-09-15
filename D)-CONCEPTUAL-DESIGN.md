@@ -67,3 +67,5 @@ sketch 1
 ![design1](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-09-15%20at%209.06.51%20AM%20(1).jpeg)
 
 ![design2](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/github%20photo.jpg)
+
+![design 3](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-09-15%20at%209.24.15%20AM.jpeg)
