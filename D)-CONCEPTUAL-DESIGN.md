@@ -1,4 +1,4 @@
-# Problem Defination
+![fn tree](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/feature_ecomode_main-760x378.jpg)# Problem Defination
 
 Design a snacks masala mixing machine with maximum storage capacity for the snacks as well as flavours,it should be user friendly to the customers that will provide the desired level of spice to thier snacks. The machine is preferred to be portable with minimum weight.the machine should be able to prepare the snacks within 2-3 minutes. cost of the machine should not exceed Rs.3000. The machine should store atleast 3 types of spices and weight should be between 5-8 kg. The functions of the machine should include coating the masalas uniformly to the snacks,storing the spices and snacks. The machine must notify the customers with a beep when the snack is ready.
 
