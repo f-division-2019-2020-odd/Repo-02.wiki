@@ -46,3 +46,5 @@
 | |User-friendly|  |  |
 | |Portable|  |  |
 | |Weight|  |  |
+
+_The selected design is_
