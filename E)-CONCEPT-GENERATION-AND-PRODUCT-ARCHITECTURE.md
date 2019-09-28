@@ -22,3 +22,27 @@
 |User-friendly| 9|  |  |  |
 |Portable| 8|  |  |  |  |
 |Weight| 7|  |  |  |  |
+|+Score|  |  |  |  |  |
+|-Score|  |  |  |  |  |
+|Total|  |  |  |  |  | 
+
+# JUSTIFICATION OF PUGH CHART:
+
+|DESIGN IDEA NO.|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|--|--|--|--|
+|1|Storage|  |  |
+| |User-friendly|  |  |
+| |Portable|  |  |
+| |Weight|  |  |
+|2|Storage|  |  |
+| |User-friendly|  |  |
+| |Portable|  |  |
+| |Weight|  |  |
+|3|Storage|  |  |
+| |User-friendly|  |  |
+| |Portable|  |  |
+| |Weight|  |  |
+|4|Storage|  |  |
+| |User-friendly|  |  |
+| |Portable|  |  |
+| |Weight|  |  |
