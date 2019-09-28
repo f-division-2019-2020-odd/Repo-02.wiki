@@ -63,8 +63,12 @@
 
 ## INTERACTION DETAILS:
 
-### _Material interactions:_
+###  Material interactions: Solids,liquids & gases that flow from one subsystem to next.
 
-_### Energy interactions:_
+### Energy interactions: Energies that must be transmitted or shielded between subsystems.
+
+### Data interactions: Signals(electrical,visual etc) that must be processed from one subsystem to the next.
+
+### Spatial interactions: Geometrical dimensions,degrees of freedom,tolerances & constraints that must be maintained between the subsystems.
 
 
