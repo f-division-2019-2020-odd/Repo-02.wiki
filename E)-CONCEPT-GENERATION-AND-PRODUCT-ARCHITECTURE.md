@@ -19,6 +19,6 @@
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
 |Storage|10|  |  |  |  |
-|User-friendly|9|  |  |  |
-|Portable|8|  |  |  |  |
-|Weight|7|  |  |  |  |
+|User-friendly| 9|  |  |  |
+|Portable| 8|  |  |  |  |
+|Weight| 7|  |  |  |  |
