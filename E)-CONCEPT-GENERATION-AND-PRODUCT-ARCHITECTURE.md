@@ -47,4 +47,20 @@
 | |Portable|  |  |
 | |Weight|  |  |
 
-_The selected design is_
+# _The selected design is_
+
+# Clustering of sub-functions & functions into subsystem in glass box/function tree
+
+# Identified list of subsystems:
+
+|SL.NO|SUB SYSTEM NAME|
+|--|--|
+| 1|  |
+| 2|  |
+| 3|  |
+
+# System interaction details table(for all the sub systems)
+
+## INTERACTION DETAILS:
+
+### _Material interactions:_
