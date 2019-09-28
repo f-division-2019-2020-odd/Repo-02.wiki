@@ -72,3 +72,6 @@
 ### Spatial interactions: Geometrical dimensions,degrees of freedom,tolerances & constraints that must be maintained between the subsystems.
 
 
+
+
+
