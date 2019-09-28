@@ -64,3 +64,7 @@
 ## INTERACTION DETAILS:
 
 ### _Material interactions:_
+
+_### Energy interactions:_
+
+
