@@ -62,8 +62,8 @@
 |SL.NO|SUB SYSTEM NAME|
 |--|--|
 | 1|User input  |
-| 2|Storage unit  |
-| 3|Coating unit  |
+| 2|Coating unit  |
+| 3|Dispensing unit  |
 
 # System interaction details table(for all the sub systems)
 
@@ -76,6 +76,16 @@
 ### Data interactions: Signals(electrical,visual etc) that must be processed from one subsystem to the next.
 
 ### Spatial interactions: Geometrical dimensions,degrees of freedom,tolerances & constraints that must be maintained between the subsystems.
+
+## SUB SYSTEM 1:USER INPUT
+
+|INTERACTIONS|STORAGE UNIT|DISPENSING UNIT|
+|--|--|
+|Energy interactions|  |  |
+|Data interactions|  |  |
+|Material interactions|  |  |
+|Spatial interactions|  |  |
+
 
 
 
