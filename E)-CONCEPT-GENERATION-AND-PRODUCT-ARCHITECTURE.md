@@ -30,10 +30,10 @@
 
 |DESIGN IDEA NO.|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
-|1|Storage|  |  |
-| |User-friendly|  |  |
-| |Portable|  |  |
-| |Weight|  |  |
+|1|Storage| 10 |All 3 masalas are stored separately but should be dispensed with a knob which is not automatic  |
+| |User-friendly| -9 | the mechanism includes coating of masalas in conical vessel which needs some kind of pressure so that the masalas  are coated uniformly to the snacks and the snacks should not be at the lower end of the machine.  |
+| |Portable| 0 |since the machine is conical type it is difficult to make it portable.  |
+| |Weight| -7 | weight of machine would not exceed 8kg.  |
 |2|Storage|  |  |
 | |User-friendly|  |  |
 | |Portable|  |  |
