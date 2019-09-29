@@ -8,7 +8,7 @@ Design a snacks masala mixing machine with maximum storage capacity for the snac
 |--|--|--|
 |ENERGY|electrical energy|mechancical energy, sound energy|
 |MATERIALS|snacks and masala|flavoured snacks|
-|DATA|
+
 
 
 # FUNCTIONS OF THE SYSTEM
