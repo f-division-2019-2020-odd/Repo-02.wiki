@@ -18,13 +18,13 @@
 
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
-|Storage|10|  |  |  |  |
-|User-friendly| 9|  |  |  |
-|Portable| 8|  |  |  |  |
-|Weight| 7|  |  |  |  |
-|+Score|  |  |  |  |  |
-|-Score|  |  |  |  |  |
-|Total|  |  |  |  |  | 
+|Storage|10| + | 0 | Datum | -- |
+|User-friendly| 9| -|--  | Datum |+|
+|Portable| 8| 0 |+  | Datum |+  |
+|Weight| 7| - | 0 |Datum  |-|
+|+Score|  |10  | 8 | 0 | 17 |
+|-Score|  |16  |18  | 0 | 27 |
+|Total|  |-6  | -10 | 0 |-10  | 
 
 # JUSTIFICATION OF PUGH CHART:
 
