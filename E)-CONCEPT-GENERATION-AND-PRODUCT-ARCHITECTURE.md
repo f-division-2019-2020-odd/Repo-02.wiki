@@ -38,16 +38,16 @@
 | |User-friendly|  |  |
 | |Portable|  |  |
 | |Weight|  |  |
-|3|Storage|  |  |
-| |User-friendly|  |  |
-| |Portable|  |  |
-| |Weight|  |  |
+|3|Storage| 0 |All the 3 masalas are stored in 3 different boxes with small pores at the bottom which can store enough quantity of masalas. And the snack is stored in a larger box. Hygiene is maintained as the boxes always remain closed |
+| |User-friendly| 0 |It is safer as it doesn't involve any complicated mechanisms for selecting the masalas & dispensig. The user has to just press the buttons to select the level of masalas & turn on the knob to dispense after a beep.  |
+| |Portable| 0 |It is portable as there are no heavy metals & machines connected to it.|
+| |Weight| 0 |Weight of the machine will not exceed 8kg.|
 |4|Storage|  |  |
 | |User-friendly|  |  |
 | |Portable|  |  |
 | |Weight|  |  |
 
-# _The selected design is_
+# _The selected design is_ _3_
 
 # Clustering of sub-functions & functions into subsystem in glass box/function tree
 
@@ -55,9 +55,9 @@
 
 |SL.NO|SUB SYSTEM NAME|
 |--|--|
-| 1|  |
-| 2|  |
-| 3|  |
+| 1|User input  |
+| 2|Storage unit  |
+| 3|Coating unit  |
 
 # System interaction details table(for all the sub systems)
 
