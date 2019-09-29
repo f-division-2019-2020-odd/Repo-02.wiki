@@ -80,12 +80,14 @@
 # System interaction details table (for all the sub systems): 
 ## SUB SYSTEM 1:USER INPUT
 
-|INTERACTIONS|STORAGE UNIT|DISPENSING UNIT|
-|--|--|
-|Energy interactions|  |  |
-|Data interactions|  |  |
-|Material interactions|  |  |
-|Spatial interactions|  |  |
+|INTERACTIONS|STORAGE UNIT|COATING UNIT|
+|--|--|--|
+|Energy interactions| NO |NO  |
+|Data interactions| YES | NO |
+|Material interactions| NO |NO  |
+|Spatial interactions|NO  | NO |
+
+EXPLAINATION:
 
 
 
