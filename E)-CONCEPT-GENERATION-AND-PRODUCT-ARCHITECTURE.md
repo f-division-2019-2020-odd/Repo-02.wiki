@@ -62,10 +62,10 @@
 |SL.NO|SUB SYSTEM NAME|
 |--|--|
 | 1|User input  |
-| 2|Coating unit  |
-| 3|Dispensing unit  |
+| 2|Storage unit  |
+| 3|Coating unit  |
 
-# System interaction details table(for all the sub systems)
+# System interaction details 
 
 ## INTERACTION DETAILS:
 
@@ -77,6 +77,7 @@
 
 ### Spatial interactions: Geometrical dimensions,degrees of freedom,tolerances & constraints that must be maintained between the subsystems.
 
+# System interaction details table (for all the sub systems): 
 ## SUB SYSTEM 1:USER INPUT
 
 |INTERACTIONS|STORAGE UNIT|DISPENSING UNIT|
