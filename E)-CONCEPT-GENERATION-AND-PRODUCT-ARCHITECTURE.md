@@ -87,29 +87,29 @@
 |Material interactions| NO |NO  |
 |Spatial interactions|YES  | NO |
 
-EXPLAINATION:
+
 
 ## SUB SYSTEM 2:STORAGE UNIT
 
 |INTERACTIONS|USER INPUT|COATING UNIT|
 |--|--|--|
 |Energy interactions|NO|NO|
-|Data interactions|NO|NO|
+|Data interactions|NO|YES|
 |Material interactions|NO|YES|
 |Spatial interactions|NO|YES|
 
-EXPLAINATION:
+
 
 ## SUB SYSTEM 3:COATING UNIT
 
 |INTERACTIONS|USER INPUT|STORAGE UNIT|
 |--|--|--|
 |Energy interactions|NO|NO|
-|Data interactions|NO|NO|
+|Data interactions|YES|NO|
 |Material interactions|NO|NO|
 |Spatial interactions|NO|NO|
 
-EXPLAINATION:
+
 
 
 
