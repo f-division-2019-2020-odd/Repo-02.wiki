@@ -34,10 +34,10 @@
 | |User-friendly| -9 | the mechanism includes coating of masalas in conical vessel which needs some kind of pressure so that the masalas  are coated uniformly to the snacks and the snacks should not be at the lower end of the machine.  |
 | |Portable| 0 |since the machine is conical type it is difficult to make it portable.  |
 | |Weight| -7 | weight of machine would not exceed 8kg.  |
-|2|Storage|0  |  |
-| |User-friendly|-9  | the snaks masala mixing machine will become quite heavy and it is not closed so it is less use |
-| |Portable|  |  |
-| |Weight|  |  |
+|2|Storage|0  |All 3 masalas are stored in 3 different boxes and dispensed which is not automatic and snack is stored in large box.  |
+| |User-friendly|-9  | the snacks masala mixing machine will become quite heavy and it is not closed so it is less use. |
+| |Portable|+8  |since it is less weight and it is rectangular so it is easy to make it portable.  |
+| |Weight|0  | weight of the machine will not exceed 7kg. |
 |3|Storage| 0 |All the 3 masalas are stored in 3 different boxes with small pores at the bottom which can store enough quantity of masalas. And the snack is stored in a larger box. Hygiene is maintained as the boxes always remain closed |
 | |User-friendly| 0 |It is safer as it doesn't involve any complicated mechanisms for selecting the masalas & dispensig. The user has to just press the buttons to select the level of masalas & turn on the knob to dispense after a beep.  |
 | |Portable| 0 |It is portable as there are no heavy metals & machines connected to it.|
