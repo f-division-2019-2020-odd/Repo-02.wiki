@@ -42,10 +42,10 @@
 | |User-friendly| 0 |It is safer as it doesn't involve any complicated mechanisms for selecting the masalas & dispensig. The user has to just press the buttons to select the level of masalas & turn on the knob to dispense after a beep.  |
 | |Portable| 0 |It is portable as there are no heavy metals & machines connected to it.|
 | |Weight| 0 |Weight of the machine will not exceed 8kg.|
-|4|Storage|  |  |
-| |User-friendly|  |  |
-| |Portable|  |  |
-| |Weight|  |  |
+|4|Storage|-10  |All the 3 masala are stored in 3 different boxes and which is not automatically open and snacks stored in large box.  |
+| |User-friendly|+9  | it is safety and snacks masala mixing machine is closed it is easy to dispensing |
+| |Portable| +8 |  |
+| |Weight| -7 |  |
 
 # _The selected design is_ _3_
 
