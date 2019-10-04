@@ -49,6 +49,8 @@
 
 # _The selected design is_ _3_
 
+    ![design3](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-10-04%20at%202.54.19%20PM.jpeg)
+
 # Clustering of sub-functions & functions into subsystem in glass box/function tree
 
 
