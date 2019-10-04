@@ -69,7 +69,7 @@ sketch 1
 
 ![design2](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/github%20photo.jpg)
 
-
+![design3](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-10-04%20at%202.54.19%20PM.jpeg)
 
 
 ![DESIGN4](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-09-30%20at%2011.20.03%20AM.jpeg)
