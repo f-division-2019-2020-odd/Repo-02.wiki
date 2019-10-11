@@ -65,7 +65,7 @@
 |--|--|
 | 1|User input  |
 | 2|Storage unit  |
-| 3|Coating unit  |
+| 3|Coating & dispensing unit  |
 
 # System interaction details 
 
@@ -82,7 +82,7 @@
 # System interaction details table (for all the sub systems): 
 ## SUB SYSTEM 1:USER INPUT
 
-|INTERACTIONS|STORAGE UNIT|COATING UNIT|
+|INTERACTIONS|STORAGE UNIT|COATING & DISPENSING UNIT|
 |--|--|--|
 |Energy interactions| NO |NO  |
 |Data interactions| YES | NO |
@@ -93,7 +93,7 @@
 
 ## SUB SYSTEM 2:STORAGE UNIT
 
-|INTERACTIONS|USER INPUT|COATING UNIT|
+|INTERACTIONS|USER INPUT|COATING & DISPENSING UNIT|
 |--|--|--|
 |Energy interactions|NO|NO|
 |Data interactions|NO|YES|
@@ -102,7 +102,7 @@
 
 
 
-## SUB SYSTEM 3:COATING UNIT
+## SUB SYSTEM 3:COATING & DISPENSING UNIT
 
 |INTERACTIONS|USER INPUT|STORAGE UNIT|
 |--|--|--|
