@@ -18,6 +18,12 @@
 
 # ELECTRONIC CIRCUIT DIAGRAMS OF SUB-SYSTEMS
 
+
+
+3.Coating and Dispensing unit.
+![circuit3](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/Copy%20of%20Arduino%20Simple%20Motor%20Direction%20Controller.png)
+
+
 # FLOW CHART OF SUB-SYSTEMS 
 
 ## 1.USER INPUT
