@@ -9,7 +9,7 @@
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
 |--|--|--|--|--|--|
-|Coating pan|Acrylic sheet|  |  |Drilling holes|
+|Coating pan|Acrylic sheet|  |  |  |Drilling holes|
 |Shaft & paddles|Acrylic sheet & nuts bolts|  |  |  |cutting|
 |Jumper wires|- |tinned copper wires|  |- |
 |DC Motor|- |  |  |- |- |
