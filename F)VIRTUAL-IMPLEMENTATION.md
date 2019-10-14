@@ -15,3 +15,15 @@
 |4.|DC Motor|- |  |  |- |- |
 |5.|Knob(for bar)|steel wire|  |1|cutting  |
 |6.|Knob(for handle)|plastic|  |1|cutting  |
+
+# ELECTRONIC CIRCUIT DIAGRAMS OF SUB-SYSTEMS
+
+# FLOW CHART OF SUB-SYSTEMS 
+
+## 1.USER INPUT
+
+## 2.STORAGE UNIT
+
+## 3.COATING & DISPENSING UNIT
+
+
