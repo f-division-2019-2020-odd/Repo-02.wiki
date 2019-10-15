@@ -16,10 +16,10 @@
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
 |--|--|--|--|--|--|
-|1.|Coating pan|Acrylic sheet|  |  |Drilling holes  |
-|2.|Shaft & paddles|Acrylic sheet & nuts bolts|  |  |cutting  |
-|3.|Jumper wires|- |tinned copper wires|  |- |
-|4.|DC Motor|- |  |  |- |- |
+|1.|Coating pan|Acrylic sheet|40cm ,20cm  |1  |Drilling holes  |
+|2.|Shaft & paddles|Acrylic sheet & nuts bolts|  | 1 |cutting  |
+|3.|Jumper wires|- |tinned copper wires| - |- |
+|4.|DC Motor|- |  | 1 |- |- |
 |5.|Knob(for bar)|steel wire|  |1|cutting  |
 |6.|Knob(for handle)|plastic|  |1|cutting  |
 
