@@ -25,7 +25,8 @@
 
 # ELECTRONIC CIRCUIT DIAGRAMS OF SUB-SYSTEMS
 
-
+1.user input
+![ckg1](https://github.com/f-division-2019-2020-odd/Repo-02)
 2. Storage unit.
 ![storage circuit](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/Smooth%20Wolt.png)
 
