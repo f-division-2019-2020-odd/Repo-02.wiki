@@ -1,7 +1,7 @@
 
 # BILL OF MATERIALS(BOM) OF THE SUB-SYSTEMS
 ## 1.USER INPUT
-(![12](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/billing.PNG)
+![ckg1]((![12](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/billing.PNG))
 ## 2.STORAGE UNIT
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
