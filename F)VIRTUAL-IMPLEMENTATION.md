@@ -5,6 +5,14 @@
 
 ## 2.STORAGE UNIT
 
+|SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
+|--|--|--|--|--|--|
+|1.|Snacks storage box|Plastic|10cm diameter|1|cutting & bending|
+|2.|Masala box|Plastic|5cm diameter|3|cutting|
+|3.|Pipe|plastic|2cm|1|-|
+|4.|servo motor|-|-|3|-|
+
+
 ## 3.COATING & DISPENSING UNIT
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
