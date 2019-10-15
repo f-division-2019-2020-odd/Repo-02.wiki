@@ -34,7 +34,7 @@
 # FLOW CHART OF SUB-SYSTEMS 
 
 ## 1.USER INPUT
-
+![flow chart1](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/flowchart.PNG)
 ## 2.STORAGE UNIT
 
 ## 3.COATING & DISPENSING UNIT
