@@ -41,6 +41,8 @@
 ![flow chart1](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/flowchart.PNG)
 ## 2.STORAGE UNIT
 
+![flow chart2](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/flow%20chart.jpg)
+
 ## 3.COATING & DISPENSING UNIT
 
 ![FLOW CHART](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/FLOW%20CHART%201.jpg)
