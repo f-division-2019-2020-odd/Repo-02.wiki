@@ -6,8 +6,8 @@
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
 |--|--|--|--|--|--|
-|1.|Snacks storage box|Plastic|10cm diameter|1|cutting & bending|
-|2.|Masala box|Plastic|5cm diameter|3|cutting|
+|1.|Snacks storage box|Plastic|10cm diameter|1|-|
+|2.|Masala box|Plastic|5cm diameter|3|-|
 |3.|Pipe|plastic|2cm|1|-|
 |4.|servo motor|-|-|4|-|
 |5.|Jumper wires|-|tinned copper wires|8|-|
@@ -53,7 +53,20 @@ BILL OF MATERIALS(INCLUDING ALL SUB-SYSTEMS):
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
 |--|--|--|--|--|--|
-|1.|
+|1.|Rectangle box|acrylic sheet|15cm length & 10cm width|1|inserting buttons|
+|2.|Buttons|plastic|5cm|5|-|
+|3.|LED|-|5cm|1|inserting LED|
+|4.|Snacks storage box|plastic|10cm diameter|1|-|
+|5.|Masala box|plastic|5cm diameter|3|-|
+|6.|Pipe|plastic|2cm|1|-|
+|7.|servo motor|-|-|4|-|
+|8.|Jumper wires|-|tinned copper wires|16|-|
+|9.|Coating pan|Acrylic sheet|40cm length 20cm width|1|drilling holes|
+|10.|Shaft & paddles|acrylic sheet & nuts bolts|10cm|1|cutting|
+|11.|DC Motor|  |  |1|-|
+|12.|Knob bar|steel wire|5cm|1|cutting|
+|13.|Knob handle|plastic|5cm|1|cutting|
+|14.|Micro-controller|Arduino Mega|AT2560|1|-|
 
 # ELECTRONIC CIRCUIT(INCLUDING ALL SUB-SYSTEMS):
 
