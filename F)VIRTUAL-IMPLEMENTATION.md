@@ -10,6 +10,7 @@
 |2.|Masala box|Plastic|5cm diameter|3|cutting|
 |3.|Pipe|plastic|2cm|1|-|
 |4.|servo motor|-|-|4|-|
+|5.|Jumper wires|-|tinned copper wires|8|-|
 
 
 ## 3.COATING & DISPENSING UNIT
@@ -18,7 +19,7 @@
 |--|--|--|--|--|--|
 |1.|Coating pan|Acrylic sheet|40cm in length ,20cm in width  |1  |Drilling holes  |
 |2.|Shaft & paddles|Acrylic sheet & nuts bolts|  | 1 |cutting  |
-|3.|Jumper wires|- |tinned copper wires| - |- |
+|3.|Jumper wires|- |tinned copper wires| 8 |- |
 |4.|DC Motor|- |  | 1 |- |- |
 |5.|Knob(for bar)|steel wire|  |1|cutting  |
 |6.|Knob(for handle)|plastic|  |1|cutting  |
