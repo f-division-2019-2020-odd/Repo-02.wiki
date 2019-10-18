@@ -63,10 +63,11 @@ BILL OF MATERIALS(INCLUDING ALL SUB-SYSTEMS):
 |8.|Jumper wires|-|tinned copper wires|16|-|
 |9.|Coating pan|Acrylic sheet|40cm length 20cm width|1|drilling holes|
 |10.|Shaft & paddles|acrylic sheet & nuts bolts|10cm|1|cutting|
-|11.|DC Motor|  |  |1|-|
+|11.|DC Motor|  |30rpm  |1|-|
 |12.|Knob bar|steel wire|5cm|1|cutting|
 |13.|Knob handle|plastic|5cm|1|cutting|
 |14.|Micro-controller|Arduino Mega|AT2560|1|-|
+|15.|Battery| |9V| -|-|
 
 # ELECTRONIC CIRCUIT(INCLUDING ALL SUB-SYSTEMS):
 
