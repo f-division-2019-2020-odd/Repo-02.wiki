@@ -72,6 +72,8 @@ BILL OF MATERIALS(INCLUDING ALL SUB-SYSTEMS):
 # ELECTRONIC CIRCUIT(INCLUDING ALL SUB-SYSTEMS):
 
 
+![system circuit](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/Screenshot%20(6).png)
+
 
 # FLOW CHART(INCLUDING ALL SUB-SYSTEMS):
 
