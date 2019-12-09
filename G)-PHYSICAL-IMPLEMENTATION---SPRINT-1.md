@@ -66,7 +66,7 @@ void loop() {
 
 # SUB-SYSTEM PHOTO
 
-
+https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-12-09%20at%207.15.28%20PM.jpeg
 
 
 
