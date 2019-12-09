@@ -1,4 +1,4 @@
-# SPRINT 1
+
 #  SUB-SYSTEM: 
 ## Coating and dispensing unit
 
