@@ -18,28 +18,51 @@ Energy interaction: power is supplied to dc motor to rotate the paddles
 
 void setup() {
   pinMode(9,OUTPUT);
+
   pinMode(10,OUTPUT);
+
   pinMode(11,OUTPUT);
+
   pinMode(12,OUTPUT);
+
 void loop() {
+
  digitalWrite(9,HIGH);
+
   digitalWrite(10,LOW);
+
   delay(3000);
+
     digitalWrite(9,LOW);
+
   digitalWrite(10,HIGH);
+
   delay(3000);
+
     digitalWrite(9,LOW);
+
+
   digitalWrite(10,LOW);
+
     digitalWrite(11,HIGH);
-  digitalWrite(12,LOW);
-  delay(1500);
-    digitalWrite(11,HIGH);
-  digitalWrite(12,LOW);
-  delay(3000);
-    digitalWrite(11,LOW);
+
   digitalWrite(12,LOW);
 
+  delay(1500);
+
+    digitalWrite(11,HIGH);
+
+  digitalWrite(12,LOW);
+
+  delay(3000);
+
+    digitalWrite(11,LOW);
+
+  digitalWrite(12,LOW);
+
+
   }
+
 
 # SUB-SYSTEM PHOTO
 
