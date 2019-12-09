@@ -99,3 +99,7 @@ for (pos = 60; pos >=0; pos -= 1)
     delay(10); 
              
   }
+
+# sprint 2 photo
+
+![sprint2 pic](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-12-09%20at%208.19.45%20PM.jpeg)
