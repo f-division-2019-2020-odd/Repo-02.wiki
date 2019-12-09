@@ -4,7 +4,9 @@
 
 # FABRICATION PLAN
 Existing plastic box as coating pan
+
 Nylon rod as rotating shaft
+
 Acrylic sheet made fron laser cutting for paddles
 
 # INTERACTION ASPECT DETAILS
