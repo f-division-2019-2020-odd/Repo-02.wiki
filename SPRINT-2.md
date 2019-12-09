@@ -1,7 +1,8 @@
 # SUB-SYSTEM:
 ## Storage unit
 
-FABRICATION PLAN
+# FABRICATION PLAN
+
 Existing vertical box of diameter=6 cm for storing snacks.
 
 Existing conical box of diameter=2 cm for storing masalas.
