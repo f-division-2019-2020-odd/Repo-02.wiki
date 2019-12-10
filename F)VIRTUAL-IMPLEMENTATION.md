@@ -1,6 +1,6 @@
 # 3D MODEL OF SUB-SYSTEMS
  ## 1. USER INPUT
-
+![user 3d](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-12-10%20at%209.06.03%20AM.jpeg)
 
  ## 2. STORAGE UNIT
 
