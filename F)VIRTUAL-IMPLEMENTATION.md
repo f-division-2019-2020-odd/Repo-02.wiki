@@ -9,7 +9,7 @@
 
 ## 3.STORAGE UNIT
 
-
+![STORAGE 3D](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-12-10%20at%209.06.08%20AM.jpeg)
 
 # BILL OF MATERIALS(BOM) OF THE SUB-SYSTEMS
 ## 1.USER INPUT
