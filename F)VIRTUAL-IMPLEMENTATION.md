@@ -61,6 +61,14 @@
 ![FLOW CHART](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/FLOW%20CHART%201.jpg)
 
 # INTEGRATION
+3D MODEL
+![3D FULL](https://github.com/f-division-2019-2020-odd/Repo-02/blob/master/WhatsApp%20Image%202019-12-10%20at%209.06.05%20AM.jpeg)
+
+
+
+
+
+
 BILL OF MATERIALS(INCLUDING ALL SUB-SYSTEMS):
 
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY|FABRICATION|
